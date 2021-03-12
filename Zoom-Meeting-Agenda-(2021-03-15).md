@@ -3,6 +3,7 @@
 Goal:  Reach for consensus on creating a plan draft for the next round of edits to the lesson
 
 1. Discuss Agenda.  Modify as necessary.
+1. Announcements and Comments
 1. Review Feedback
     - Email from Sara Lin (2/23/2021)
         1. Before we start
