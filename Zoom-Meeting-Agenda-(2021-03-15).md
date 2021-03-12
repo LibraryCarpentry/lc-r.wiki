@@ -17,4 +17,4 @@ Goal:  Reach for consensus on creating a plan draft for the next round of edits 
     - numerous
 3. Prioritize Next Steps
 4. Subgroups
-5. Next Meeting
+5. Next Meeting(s) and meeting frequency
