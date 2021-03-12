@@ -1,4 +1,4 @@
-# Tentative Agenda
+# Proposed Agenda
 
 1. Review Feedback
     - Email from Sara Lin (2/23/2021)
