@@ -50,7 +50,7 @@ A list of maintainers is found in the [readme](https://github.com/LibraryCarpent
 	      - Clarke] will make the site up to date and (push changes and rebuild).  Clarke will notify us.
 
 ---
-Sarah's proposed outline :
+## Sarah's proposed outline :
 
 1. Before we start (all)
 2. Starting with Data
